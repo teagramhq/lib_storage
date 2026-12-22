@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://teagram.io">teagram.io</a> · <a href="https://web.teagram.io">Open Teagram Web</a> · <a href="https://github.com/teagramhq/teagram-server">Server</a> · <a href="https://github.com/teagramhq/teagram-web">Web client</a> · <a href="https://github.com/teagramhq/teagram-desktop">Mac app</a></p>
 
-A fork of [desktop-app/lib_storage](https://github.com/desktop-app/lib_storage), used by [teagram-desktop](https://github.com/teagramhq/teagram-desktop). It differs from upstream in the local cache: the app's checks run on the cache's own queue when it opens and before it is cleared, and a closed cache can be cleared too, for example on sign-out ([compare with upstream](https://github.com/teagramhq/lib_storage/compare/desktop-app:lib_storage:master...master)).
+A fork of [desktop-app/lib_storage](https://github.com/desktop-app/lib_storage), used by [teagram-desktop](https://github.com/teagramhq/teagram-desktop). It differs from upstream in the local cache: the app's checks run on the cache's own queue when it opens and before it is cleared, even when it is already closed, for example on sign-out ([compare with upstream](https://github.com/teagramhq/lib_storage/compare/desktop-app:lib_storage:master...master)).
 
 Report bugs in [teagram-desktop](https://github.com/teagramhq/teagram-desktop/issues).
 
